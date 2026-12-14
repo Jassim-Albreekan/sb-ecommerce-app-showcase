@@ -2,7 +2,9 @@
 
 Buy and sell used products, books and devices with students near your university. Arabic and English, on Android and the web. Built for a client.
 
-> This repository is a showcase. The source code is private.
+> This repository is a showcase with an installable test version. The source code is private.
+
+**[Install on Android](#install-on-android)** · **[What isn't ready yet](#not-ready-yet)**
 
 <p align="center">
   <a href="sb-showcase.mp4"><img src="sb-showcase-preview.gif" width="300" alt="SB app preview: browsing, basket, sign-up, checkout, chat, English, fingerprint sign-in"></a>
@@ -15,11 +17,37 @@ Buy and sell used products, books and devices with students near your university
 - Shows products from the nearest university first, with search, categories and favourites.
 - Sellers list items at a fixed price or as an auction. Each seller has a store page with ratings and reviews.
 - Buyers chat with sellers and can send photos.
-- Checkout takes card payments through Moyasar, and each order can be followed from placed to delivered.
-- Push notifications for replies, orders and new versions.
+- Orders go from basket to checkout, then from placed to delivered. Card payment is a demo for now and charges nothing.
+- Push notifications for replies to your comments and for new versions.
 - Sign up with a phone number and an SMS code, then sign back in with a fingerprint, face or passkey.
 - Arabic (right to left) and English. Arabic text that people write is translated to English on the phone itself.
 - New versions install themselves: when a release goes out, the app asks to update and installs it.
+
+## Install on Android
+
+This is a test version for Android 7 or newer. Please read [what isn't ready yet](#not-ready-yet) first.
+
+1. On your phone, open the [latest release](https://github.com/Jassim-Albreekan/sb-ecommerce-app-showcase/releases/latest).
+2. Under Assets, download the file ending in `arm64-v8a.apk`. Very old phones need `armeabi-v7a.apk`.
+3. Open the file. Android asks you to allow installs from your browser or file manager. Allow it, then tap Install.
+
+New versions arrive inside the app, so you only do this once. Android may warn that the app isn't from Google Play. It isn't on any app store yet.
+
+The two "Source code" files GitHub adds to every release contain only this page and its pictures, not the app's code.
+
+## Not ready yet
+
+**Please don't type a real card number.** Payments are a demo.
+
+- **Payments:** no money moves. Any order you place stays unpaid, so please don't send or expect anything for it.
+- **Orders are real records:** a seller can see an order you place. Only order from someone who knows you're testing.
+- **Auctions:** there is no bid button. Offers are written in the comments.
+- **Notifications:** you get them for replies to your comments and for new versions. Chat messages and orders don't send any yet.
+- **Translation:** Arabic to English runs on the phone and gets some titles wrong. Descriptions, comments and chat have a "Show original text" link.
+- **iPhone:** not available.
+- **Crash reports:** the app doesn't send them yet. If it closes by itself, I won't know unless you tell me.
+
+What you post is visible to other people using the app, so don't share private details. You can delete your account in the app, under Account.
 
 ## My role
 
@@ -33,9 +61,9 @@ I used AI coding agents as part of my workflow, mainly Claude Code and OpenAI's 
 - Firebase: Authentication, Firestore, Cloud Storage, Cloud Functions, Hosting, Cloud Messaging and App Check.
 - Fingerprint sign-in with the phone's biometrics, and passkeys (WebAuthn) in the browser, checked by Cloud Functions.
 - On-device translation: ML Kit on Android, Bergamot in the browser.
-- Moyasar for card payments.
+- Card payments are designed for Moyasar. The connection isn't built yet.
 - GitHub Actions tests, builds, signs and publishes every release.
-- 656 app tests, 175 security-rule tests and server function tests.
+- More than 650 app tests, 175 security-rule tests and server function tests.
 
 ## Screens
 
